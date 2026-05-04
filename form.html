@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form in html</title>
+</head>
+<body>
+    <form action="" method="get">
+        <input type="text" name="username" required><br>
+        <input type="password" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}">
+        <br>
+        <input type="number" name="age" min="1" max="120" step="1" value="25">
+
+        <br>
+        <p>Hobbies:</p>
+<input type="checkbox" name="hobbies[]" value="music" id="music">
+<label for="music">Music</label>
+
+<input type="checkbox" name="hobbies[]" value="sports" id="sports" checked>
+<label for="sports">Sports</label>
+
+<input type="checkbox" name="hobbies[]" value="reading" id="reading">
+<label for="reading">Reading</label>
+
+<!-- Name me [] lagaoge to server pe array ke form me multiple values jayengi -->
+
+<br><input type="submit" value="Regesternow">
+    <button>Submit</button>
+    </form>
+    
+    <button type="submit">
+   <span>✓</span> Save Changes
+</button>
+</body>
+</html>
